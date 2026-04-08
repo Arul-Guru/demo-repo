@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"/c/Users/ArulanandhaGuru/Documents/BE/pyservers/ecomm/venv/Scripts/pip.exe\" list:*)",
+      "Bash(\"/c/Users/ArulanandhaGuru/Documents/BE/pyservers/ecomm/venv/Scripts/uvicorn.exe\" app.main:app --reload)",
+      "Bash(jobs)",
+      "Bash(pkill -f uvicorn)",
+      "Bash(curl -s http://127.0.0.1:8000/docs -o /dev/null -w \"%{http_code}\")",
+      "Bash(taskkill //F //IM uvicorn.exe)",
+      "Bash(taskkill //F //IM python.exe)"
+    ]
+  }
+}
